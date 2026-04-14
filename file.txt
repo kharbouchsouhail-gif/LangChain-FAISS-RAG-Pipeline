@@ -1,0 +1,9 @@
+hy 
+my anme is sousou
+LangChain est une bibliothèque Python utilisée pour construire des applications basées sur des modèles de langage.
+
+Elle permet de charger des documents, les transformer en vecteurs, et interroger ces données avec des modèles comme GPT.
+
+Les document loaders sont utilisés pour lire différents types de fichiers comme PDF, TXT, HTML, etc.
+
+Ce fichier est utilisé pour tester le TextLoader dans LangChain.
